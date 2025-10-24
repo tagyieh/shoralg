@@ -1,0 +1,332 @@
+{
+    "experiments": [
+        {
+            "N": 15,
+            "a": 2,
+            "total_bits": 25,
+            "qubits": 17,
+            "classical_bits": 8,
+            "total_gates": 1874,
+            "gate_types": {
+                "mcphase": 768,
+                "p": 256,
+                "cp": 256,
+                "qft_dg": 145,
+                "qft": 144,
+                "x": 129,
+                "cx": 128,
+                "cswap": 32,
+                "h": 8,
+                "measure": 8
+            },
+            "execution_time": 0.3618314266204834,
+            "period_candidates": [
+                8,
+                2,
+                4
+            ],
+            "success": "True",
+            "successful_period": 2,
+            "factor_1": 5,
+            "factor_2": 3
+        },
+        {
+            "N": 21,
+            "a": 2,
+            "total_bits": 31,
+            "qubits": 21,
+            "classical_bits": 10,
+            "total_gates": 3412,
+            "gate_types": {
+                "mcphase": 1500,
+                "p": 500,
+                "cp": 500,
+                "qft_dg": 221,
+                "qft": 220,
+                "x": 201,
+                "cx": 200,
+                "cswap": 50,
+                "h": 10,
+                "measure": 10
+            },
+            "execution_time": 3.698213577270508,
+            "period_candidates": [
+                16,
+                8,
+                2,
+                6
+            ],
+            "success": "True",
+            "successful_period": 16,
+            "factor_1": 3,
+            "factor_2": 7
+        },
+        {
+            "N": 33,
+            "a": 2,
+            "total_bits": 37,
+            "qubits": 25,
+            "classical_bits": 12,
+            "total_gates": 5618,
+            "gate_types": {
+                "mcphase": 2592,
+                "p": 864,
+                "cp": 864,
+                "qft_dg": 313,
+                "qft": 312,
+                "x": 289,
+                "cx": 288,
+                "cswap": 72,
+                "h": 12,
+                "measure": 12
+            },
+            "execution_time": 126.99191880226135,
+            "period_candidates": [
+                32,
+                2,
+                8,
+                10,
+                12
+            ],
+            "success": "True",
+            "successful_period": 32,
+            "factor_1": 3,
+            "factor_2": 11
+        },
+        {
+            "N": 35,
+            "a": 2,
+            "total_bits": 37,
+            "qubits": 25,
+            "classical_bits": 12,
+            "total_gates": 5618,
+            "gate_types": {
+                "mcphase": 2592,
+                "p": 864,
+                "cp": 864,
+                "qft_dg": 313,
+                "qft": 312,
+                "x": 289,
+                "cx": 288,
+                "cswap": 72,
+                "h": 12,
+                "measure": 12
+            },
+            "execution_time": 129.8821268081665,
+            "period_candidates": [
+                32,
+                2,
+                4,
+                6,
+                8,
+                16,
+                18
+            ],
+            "success": "True",
+            "successful_period": 32,
+            "factor_1": 5,
+            "factor_2": 7
+        },
+        {
+            "N": 39,
+            "a": 2,
+            "total_bits": 37,
+            "qubits": 25,
+            "classical_bits": 12,
+            "total_gates": 5618,
+            "gate_types": {
+                "mcphase": 2592,
+                "p": 864,
+                "cp": 864,
+                "qft_dg": 313,
+                "qft": 312,
+                "x": 289,
+                "cx": 288,
+                "cswap": 72,
+                "h": 12,
+                "measure": 12
+            },
+            "execution_time": 127.32456183433533,
+            "period_candidates": [
+                32,
+                2,
+                4,
+                8,
+                16,
+                18
+            ],
+            "success": "True",
+            "successful_period": 32,
+            "factor_1": 3,
+            "factor_2": 13
+        },
+        {
+            "N": 51,
+            "a": 2,
+            "total_bits": 37,
+            "qubits": 25,
+            "classical_bits": 12,
+            "total_gates": 5618,
+            "gate_types": {
+                "mcphase": 2592,
+                "p": 864,
+                "cp": 864,
+                "qft_dg": 313,
+                "qft": 312,
+                "x": 289,
+                "cx": 288,
+                "cswap": 72,
+                "h": 12,
+                "measure": 12
+            },
+            "execution_time": 125.01055574417114,
+            "period_candidates": [
+                32,
+                2,
+                4,
+                6,
+                8,
+                10,
+                16
+            ],
+            "success": "True",
+            "successful_period": 2,
+            "factor_1": 17,
+            "factor_2": 3
+        },
+        {
+            "N": 55,
+            "a": 2,
+            "total_bits": 37,
+            "qubits": 25,
+            "classical_bits": 12,
+            "total_gates": 5618,
+            "gate_types": {
+                "mcphase": 2592,
+                "p": 864,
+                "cp": 864,
+                "qft_dg": 313,
+                "qft": 312,
+                "x": 289,
+                "cx": 288,
+                "cswap": 72,
+                "h": 12,
+                "measure": 12
+            },
+            "execution_time": 127.69999980926514,
+            "period_candidates": [
+                32,
+                2,
+                4,
+                6,
+                14,
+                16
+            ],
+            "success": "True",
+            "successful_period": 32,
+            "factor_1": 5,
+            "factor_2": 11
+        },
+        {
+            "N": 57,
+            "a": 2,
+            "total_bits": 37,
+            "qubits": 25,
+            "classical_bits": 12,
+            "total_gates": 5618,
+            "gate_types": {
+                "mcphase": 2592,
+                "p": 864,
+                "cp": 864,
+                "qft_dg": 313,
+                "qft": 312,
+                "x": 289,
+                "cx": 288,
+                "cswap": 72,
+                "h": 12,
+                "measure": 12
+            },
+            "execution_time": 128.4441978931427,
+            "period_candidates": [
+                32,
+                2,
+                4,
+                14,
+                16
+            ],
+            "success": "True",
+            "successful_period": 32,
+            "factor_1": 3,
+            "factor_2": 19
+        },
+        {
+            "N": 65,
+            "a": 2,
+            "total_bits": 43,
+            "qubits": 29,
+            "classical_bits": 14,
+            "total_gates": 8612,
+            "gate_types": {
+                "mcphase": 4116,
+                "p": 1372,
+                "cp": 1372,
+                "qft_dg": 421,
+                "qft": 420,
+                "x": 393,
+                "cx": 392,
+                "cswap": 98,
+                "h": 14,
+                "measure": 14
+            },
+            "execution_time": 3659.3053550720215,
+            "period_candidates": [
+                64,
+                2,
+                34,
+                4,
+                8,
+                10,
+                22
+            ],
+            "success": "True",
+            "successful_period": 64,
+            "factor_1": 5,
+            "factor_2": 13
+        },
+        {
+            "N": 69,
+            "a": 2,
+            "total_bits": 43,
+            "qubits": 29,
+            "classical_bits": 14,
+            "total_gates": 8612,
+            "gate_types": {
+                "mcphase": 4116,
+                "p": 1372,
+                "cp": 1372,
+                "qft_dg": 421,
+                "qft": 420,
+                "x": 393,
+                "cx": 392,
+                "cswap": 98,
+                "h": 14,
+                "measure": 14
+            },
+            "execution_time": 3584.245275735855,
+            "period_candidates": [
+                64,
+                32,
+                2,
+                4,
+                10,
+                12,
+                16,
+                18
+            ],
+            "success": "True",
+            "successful_period": 64,
+            "factor_1": 3,
+            "factor_2": 23
+        }
+    ]
+}
