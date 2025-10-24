@@ -2,7 +2,7 @@
 
 This is an implementation of Shor's algorithm, written for the course DD2367
 Quantum Computing for Computer Scientists taken at KTH Royal Institute of
-Technology in the academic year 2025/2026, Fall Semester.
+Technology in the academic year 2025/2026, Fall Semester. 
 
 Under `src/`, one can find two Jupyter notebooks:
 
